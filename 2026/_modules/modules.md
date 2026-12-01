@@ -220,7 +220,7 @@ title: ""
 
 <tr class="u-persistence">
 <td class="col-day">Tue, Nov 24</td>
-<td class="col-lecture"><strong>Lecture 23:</strong> Persistence (3): Naming</td>
+<td class="col-lecture"><span class="label label-yellow">Class Cancelled</span></td>
 <td class="col-readings"></td>
 </tr>
 
@@ -232,7 +232,7 @@ title: ""
 
 <tr class="u-persistence">
 <td class="col-day">Tue, Dec 01</td>
-<td class="col-lecture"><strong>Lecture 24:</strong> Review<br><strong>Slides:</strong> <a href="https://moodle.brandeis.edu/mod/resource/view.php?id=410115" target="_blank" rel="noopener"><i class="lec-slides-icon" aria-label="Slides"></i></a></td>
+<td class="col-lecture"><strong>Lecture 23:</strong> Review<br><strong>Slides:</strong> <a href="https://moodle.brandeis.edu/mod/resource/view.php?id=410115" target="_blank" rel="noopener"><i class="lec-slides-icon" aria-label="Slides"></i></a></td>
 <td class="col-readings"><strong>OSC:</strong> Ch 13 (skip 13.3.3–end)<br><strong>OSTEP:</strong> Ch 42, Ch 45</td>
 </tr>
 
