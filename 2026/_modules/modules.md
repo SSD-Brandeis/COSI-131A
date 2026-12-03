@@ -236,6 +236,12 @@ title: ""
 <td class="col-readings"><strong>OSC:</strong> Ch 13 (skip 13.3.3–end)<br><strong>OSTEP:</strong> Ch 42, Ch 45</td>
 </tr>
 
+<tr class="u-persistence recitation">
+<td class="col-day">Wed, Dec 02</td>
+<td class="col-lecture"><strong>Recitation: </strong><a href="https://moodle.brandeis.edu/mod/resource/view.php?id=410323" target="_blank" rel="noopener"><i class="slides-icon" aria-label="Recitation Slides"></i></a></td>
+<td class="col-readings"></td>
+</tr>
+
 <tr class="u-review">
 <td class="col-day">Thu, Dec 03</td>
 <td class="col-lecture"><span class="label label-purple">Quiz II</span></td>
